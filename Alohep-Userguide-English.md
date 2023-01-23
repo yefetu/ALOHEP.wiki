@@ -5,3 +5,10 @@ English: The AloHEP software, developed using the Java programming language, is 
 ![image](https://user-images.githubusercontent.com/102833131/213978632-c10b790e-43cf-41b6-baa7-f3cacdaaa679.png)
 
 Figure 1 AloHEP Userinterface
+
+The main panel consists of three sub-panels. The top two panels are accelerator panels where information about the accelerators in which particle collisions are to be performed in the simulation is entered, and the bottom panel is the settings panel where the parameters of the simulation are entered. When selecting the accelerator to be used in the collision simulation, the particle type used is selected first. After the particle type is selected, the accelerators in the bottom of the panel are automatically updated accordingly, so the accelerator can be selected from the ones listed in the bottom of the panel. If accelerator parameters not found in the AloHEP software's save file are desired to be used, the accelerator type "Custom" is selected. After this selection, modifications can be made based on the last selected accelerator parameters, and the edited parameters can be added to the AloHEP software's save file with the desired name using the "save" button at the top of the panel. After selecting the accelerators in the AloHEP software, the number of macro-particles in the simulation, the simulation resolution, and other simulation parameters can be adjusted from the settings panel at the bottom of the interface, and after selecting the desired effects in the simulation, the simulation can be started by pressing the "calculate" button. The AloHEP software has a graphic panel that shows the progress of macro-particles step by step and appears when the simulation starts. The changes in the shape of the packets can be tracked through this interface.
+
+![image](https://user-images.githubusercontent.com/102833131/213979261-b313f598-8ed5-42b0-a934-eb36ee889cd5.png)
+
+Figure 2. Alohep Graphic Interface
+
