@@ -18,4 +18,4 @@ While the graphic panel is running, the axis on which the collision is being obs
 
 Figure 3. Alohep Result Panel
 
- 
+ The luminosity value is calculated in two different ways, nominal and effective. The nominal luminosity value is obtained analytically using Equation 1, while the effective luminosity value is obtained from the results of the simulation. Additionally, by comparing the two luminosity values, factors that increase/decrease the luminosity due to the effects added in the simulation are obtained.
