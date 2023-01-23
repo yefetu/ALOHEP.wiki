@@ -17,3 +17,6 @@ Simülasyon işleminin bitiminde grafik paneli kapanarak sonuç paneli açılır
 
 ![image](https://user-images.githubusercontent.com/102833131/213977093-50d51de1-1d93-41d4-bcfe-2950ee42f69c.png)
 
+Şekil 3: AloHEP yazılımının sonuç paneli
+
+Işınlık değeri nominal ve efektif olmak üzere iki farklı şekilde hesaplanır. Nominal ışınlık değeri Denklem 2.19 kullanılarak analitik olarak elde edilirken efektif ışınlık değeri gerçekleştirilen simülasyon sonucunda elde edilir. Ayrıca, iki ışınlık değeri oranlanarak simülasyona eklenen etkilerin ışınlığı arttırma/azaltma faktörleri elde edilir.
