@@ -12,3 +12,10 @@ The main panel consists of three sub-panels. The top two panels are accelerator 
 
 Figure 2. Alohep Graphic Interface
 
+While the graphic panel is running, the axis on which the collision is being observed can be changed by pressing the x, y and z keys on the keyboard. The selected axis can be zoomed in  using the mouse wheel. This way, the change in shape of the bunch can be easily tracked during the simulation. Additionally, by pressing the r key on the keyboard, the boundaries of the collision region, slices and cells can be seen on the graphic panel during the simulation. At the end of the simulation process, the graphic panel closes and the result panel opens. Here, the results obtained for the center of mass energy and luminosity of the collision; the cross-sections of the bunches, the beam-beam tuneshift and the disruption parameters are displayed.
+
+![image](https://user-images.githubusercontent.com/102833131/213979993-2e0b15a5-b228-4281-aa76-072ccd0ee5c1.png)
+
+Figure 3. Alohep Result Panel
+
+ 
