@@ -20,4 +20,4 @@ Figure 3. Alohep Result Panel
 
  The luminosity value is calculated in two different ways, nominal and effective. The nominal luminosity value is obtained analytically using Equation 1, while the effective luminosity value is obtained from the results of the simulation. Additionally, by comparing the two luminosity values, factors that increase/decrease the luminosity due to the effects added in the simulation are obtained.
 
-![image](https://user-images.githubusercontent.com/102833131/213977517-c75a03a4-9241-45ef-aecf-7b7e2c56745a.png)                         (Equation. 1)
+![image](https://user-images.githubusercontent.com/102833131/213977517-c75a03a4-9241-45ef-aecf-7b7e2c56745a.png)                         (Equation 1)
